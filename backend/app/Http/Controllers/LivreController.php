@@ -20,4 +20,16 @@ class LivreController extends Controller
 
         return LivreResource::collection($livres);
     }
+    public function show($id)
+{
+    $livre = $this->livreService->getLivreById($id);
+
+    if (!$livre) {
+        return response()->json([
+            'message' => 'Livre introuvable'
+        ], 404);
+    }
+
+    return new LivreResource($livre);
+}
 }

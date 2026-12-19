@@ -10,5 +10,9 @@ class LivreService
     {
         return Livre::all();
     }
+    public function getLivreById($id)
+{
+    return Livre::find($id);
+}
     
 }
