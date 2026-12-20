@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Services\LivreService;
 use App\Http\Resources\LivreResource;
+use App\Http\Requests\StoreLivreRequest;
 
 class LivreController extends Controller
 {
@@ -31,5 +32,14 @@ class LivreController extends Controller
     }
 
     return new LivreResource($livre);
+}
+public function store(StoreLivreRequest $request)
+{
+    $livre = $this->livreService->createLivre($request->validated());
+
+    return response()->json([
+        'message' => 'Livre créé avec succès',
+        'data' => new LivreResource($livre)
+    ], 201);
 }
 }

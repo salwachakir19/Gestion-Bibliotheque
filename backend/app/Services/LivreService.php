@@ -14,5 +14,9 @@ class LivreService
 {
     return Livre::find($id);
 }
+public function createLivre($data)
+{
+    return Livre::create($data);
+}
     
 }
