@@ -11,3 +11,5 @@ Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
     return $request->user();
 });
 Route::get('/livres/{id}', [LivreController::class, 'show']);
+
+Route::post('/livres', [LivreController::class, 'store']);
