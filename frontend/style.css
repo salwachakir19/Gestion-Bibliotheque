@@ -1,0 +1,62 @@
+
+body {
+    background-color: #fce4ec;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #ad5277;
+    font-weight: bold;
+}
+
+.card {
+    background-color: #fff0f5;
+    border: 1px solid #f3c2d5;
+    border-radius: 12px;
+}
+
+.card-header {
+    background-color: #f8bbd0;
+    color: #843b5d;
+    font-weight: bold;
+}
+
+.form-control {
+    border: 1px solid #e8a6bf;
+}
+
+.form-control:focus {
+    border-color: #d979a1;
+    box-shadow: 0 0 5px #e8a6bf;
+}
+
+.btn-primary {
+    background-color: #d979a1;
+    border-color: #d979a1;
+}
+
+.btn-primary:hover {
+    background-color: #bd5f88;
+    border-color: #bd5f88;
+}
+
+.btn-warning {
+    background-color: #f4b6ce;
+    border-color: #f4b6ce;
+    color: #74334f;
+}
+
+.btn-danger {
+    background-color: #c76b91;
+    border-color: #c76b91;
+}
+
+.table thead {
+    background-color: #f8bbd0;
+    color: #843b5d;
+}
+
+.table {
+    background-color: white;
+    border-radius: 8px;
+}
